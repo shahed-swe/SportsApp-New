@@ -268,6 +268,9 @@ function Router() {
         </Switch>
       </Suspense>
       {shouldShowAIChat && <AIChatWidget />}
+      <PWAInstallPrompt />
+      <PWAUpdateNotification />
+      <IOSInstallPrompt />
     </div>
   );
 }
@@ -281,9 +284,6 @@ function App() {
             <TooltipProvider>
               <RealtimeManager />
               <Toaster />
-              <PWAInstallPrompt />
-              <PWAUpdateNotification />
-              <IOSInstallPrompt />
               <Router />
             </TooltipProvider>
           </AdminAuthProvider>
