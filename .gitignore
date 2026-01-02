@@ -20,7 +20,6 @@ build/
 
 # User uploads / backups / archives
 uploads/
-attached_assets/
 *.log
 *.tar.gz
 *.zip
