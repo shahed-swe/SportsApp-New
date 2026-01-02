@@ -14,6 +14,9 @@ import { ProtectedRoute } from "./lib/protected-route";
 import { AdminProtectedRoute } from "./lib/admin-protected-route";
 import { AIChatWidget } from "@/components/ai-chat-widget";
 import { realtimeEventBus } from "@/lib/realtime";
+import { PWAInstallPrompt } from "@/components/pwa-install-prompt";
+import { PWAUpdateNotification } from "@/components/pwa-update-notification";
+import { IOSInstallPrompt } from "@/components/ios-install-prompt";
 
 // Real-time connection manager component
 function RealtimeManager() {
@@ -278,6 +281,9 @@ function App() {
             <TooltipProvider>
               <RealtimeManager />
               <Toaster />
+              <PWAInstallPrompt />
+              <PWAUpdateNotification />
+              <IOSInstallPrompt />
               <Router />
             </TooltipProvider>
           </AdminAuthProvider>
