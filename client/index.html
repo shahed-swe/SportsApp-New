@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- Google Tag Manager -->
+  <script>(function (w, d, s, l, i) {
+      w[l] = w[l] || []; w[l].push({
+        'gtm.start':
+          new Date().getTime(), event: 'gtm.js'
+      }); var f = d.getElementsByTagName(s)[0],
+        j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+          'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+    })(window, document, 'script', 'dataLayer', 'GTM-K2FXWGT5');</script>
+  <!-- End Google Tag Manager -->
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+  <title>SportsApp - Ultimate Sports Network</title>
+  <meta name="description"
+    content="Join the ultimate sports network with real-time feeds, drills, messaging, and sports news. Connect with athletes and fans worldwide." />
+  <meta name="keywords" content="sports, cricket, coaching, social network, sports news, athletics, training" />
+  <meta name="author" content="SportsApp" />
+
+  <!-- Open Graph tags for social media -->
+  <meta property="og:title" content="SportsApp - Ultimate Sports Network" />
+  <meta property="og:description"
+    content="Join the ultimate sports network with real-time feeds, drills, messaging, and sports news." />
+  <meta property="og:type" content="website" />
+
+  <!-- PWA Meta Tags -->
+  <meta name="theme-color" content="#1f2937" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="SportsApp" />
+  <meta name="application-name" content="SportsApp" />
+  <meta name="msapplication-TileColor" content="#1f2937" />
+  <meta name="msapplication-config" content="/browserconfig.xml" />
+  
+  <!-- iOS Specific Meta Tags -->
+  <meta name="format-detection" content="telephone=no" />
+  <meta name="apple-touch-fullscreen" content="yes" />
+  <meta name="apple-mobile-web-app-orientations" content="portrait" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+
+  <!-- PWA Icons -->
+  <link rel="apple-touch-icon" href="/icons/icon-180x180.png" />
+  <link rel="apple-touch-icon" sizes="57x57" href="/icons/icon-57x57.png" />
+  <link rel="apple-touch-icon" sizes="60x60" href="/icons/icon-60x60.png" />
+  <link rel="apple-touch-icon" sizes="72x72" href="/icons/icon-72x72.png" />
+  <link rel="apple-touch-icon" sizes="76x76" href="/icons/icon-76x76.png" />
+  <link rel="apple-touch-icon" sizes="114x114" href="/icons/icon-114x114.png" />
+  <link rel="apple-touch-icon" sizes="120x120" href="/icons/icon-120x120.png" />
+  <link rel="apple-touch-icon" sizes="144x144" href="/icons/icon-144x144.png" />
+  <link rel="apple-touch-icon" sizes="152x152" href="/icons/icon-152x152.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/icons/icon-180x180.png" />
+
+  <!-- PWA Icons -->
+  <link rel="apple-touch-icon" sizes="72x72" href="/icons/icon-72x72.png" />
+  <link rel="apple-touch-icon" sizes="96x96" href="/icons/icon-96x96.png" />
+  <link rel="apple-touch-icon" sizes="128x128" href="/icons/icon-128x128.png" />
+  <link rel="apple-touch-icon" sizes="144x144" href="/icons/icon-144x144.png" />
+  <link rel="apple-touch-icon" sizes="152x152" href="/icons/icon-152x152.png" />
+  <link rel="apple-touch-icon" sizes="192x192" href="/icons/icon-192x192.png" />
+  <link rel="apple-touch-icon" sizes="384x384" href="/icons/icon-384x384.png" />
+  <link rel="apple-touch-icon" sizes="512x512" href="/icons/icon-512x512.png" />
+
+  <!-- Web App Manifest -->
+  <link rel="manifest" href="/manifest.webmanifest" />
+
+  <!-- Early capture of beforeinstallprompt so React component can show prompt even if event fires before hydration -->
+  <script>
+    (function(){
+      window.__bipEvent = null; // will hold the deferred prompt
+      window.addEventListener('beforeinstallprompt', function(e) {
+        try {
+          console.log('[PWA] early beforeinstallprompt event captured');
+          e.preventDefault(); // prevent auto-mini-infobar
+          window.__bipEvent = e;
+          window.dispatchEvent(new CustomEvent('bip-ready'));
+        } catch(err) {
+          console.warn('[PWA] error handling beforeinstallprompt', err);
+        }
+      });
+    })();
+  </script>
+
+  <!-- Font preloads -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-K2FXWGT5" height="0" width="0"
+      style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
+  <div id="root"></div>
+  <script type="module" src="/src/main.tsx"></script>
+  <!-- This is a replit script which adds a banner on the top of the page when opened in development mode outside the replit environment -->
+  <script type="text/javascript" src="https://replit.com/public/js/replit-dev-banner.js"></script>
+</body>
+
+</html>
